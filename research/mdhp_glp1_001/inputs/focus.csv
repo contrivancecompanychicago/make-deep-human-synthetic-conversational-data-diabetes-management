@@ -1,0 +1,9 @@
+synthetic_id,area,area_id,age,fictional_condition_history,DB01_script_stage_0_to_4,fictional_social_history,scripted_line
+SYN-01,Austin,25,64,Obesity,1,Lives alone. Shops every two weeks and has a freezer.,"I buy broccoli frozen. If you ask when I’ll start buying fresh, where does that leave me?"
+SYN-02,Austin,25,76,Type 2 diabetes,2,Shares meals with a sibling. Plans to add vegetables to soup next week.,I make soup on Mondays. My sister buys the groceries. Which one of us are you asking about?
+SYN-03,West Garfield Park,26,67,Prediabetes,3,Prepares meals for two. Recently began packing fruit for lunch.,I started packing an apple last month. I still stop for a sandwich. Both things happen.
+SYN-04,West Garfield Park,26,72,Obesity and type 2 diabetes,4,Has kept a vegetable side at dinner for a year. Uses a grocery delivery service.,I haven’t changed anything lately. I’ve been doing it for a year. Would that count?
+SYN-05,East Garfield Park,27,62,Obesity and prediabetes,0,Cooks for three generations. Has no current plans to change produce intake.,"Before we talk about changing dinner, can I tell you what we already eat?"
+SYN-06,East Garfield Park,27,81,Type 2 diabetes,1,Enjoys community lunches and is considering more fruit. Does not choose the lunch menu.,I pick my breakfast. At lunch I eat what they serve. Can we talk about those separately?
+SYN-07,North Lawndale,29,69,Obesity,2,Cares for a partner. Plans to try a vegetable side twice next week.,I can tell you my plan for Tuesday. I can’t promise what the next six months look like.
+SYN-08,North Lawndale,29,74,Obesity and type 2 diabetes,3,Recently added vegetables to takeout meals. Rarely cooks.,I order an extra side of greens. I’m eating more vegetables without cooking more often.
